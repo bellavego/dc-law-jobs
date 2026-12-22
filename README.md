@@ -10,7 +10,7 @@ Every row is read from the employer's own careers site, not a repost aggregator,
 
 **2 of these were posted in the last 3 days.** They show as *New: members* below: members see the firm and apply link the day a role posts, while the first applications are still being read. [Try it free for 7 days](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs).
 
-Want an email the day a firm you're targeting posts? [Set up alerts on BellAveGo](https://www.bellavego.com/law/washington?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs).
+**Get your 8 best matches by email, free, no card:** [pick your area and city](https://www.bellavego.com/law/washington?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs).
 
 Quick answers with live counts: [who is hiring in finance and law right now](https://www.bellavego.com/answers?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs).
 
@@ -65,7 +65,7 @@ Track recruiting in your own Google Sheet: paste `=IMPORTDATA("https://www.bella
 | [Akerman](https://www.bellavego.com/firms/akerman?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) | IP Docketing Supervisor | Washington | 0-2 yrs | 2026-12-08 | [Apply](https://www.bellavego.com/jobs/akerman-ip-docketing-supervisor-5edab56?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) |
 | [Charles River Associates](https://www.bellavego.com/firms/charles-river-associates?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) | Principal/Litigation Services (Energy practice) | Washington | 5+ yrs | 2026-12-05 | [Apply](https://www.bellavego.com/jobs/charles-river-associates-principal-litigation-services-energy-practice-285f546?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) |
 | [Clifford Chance](https://www.bellavego.com/firms/clifford-chance?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) | Project Development and Finance Associate Attorney | Washington | 2+ yrs | 2026-12-03 | [Apply](https://www.bellavego.com/jobs/clifford-chance-project-development-and-finance-associate-attorney-0f89b73?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) |
-| Berkeley Research Group | Managing Consultant - Government Contracts & Accounting | Washington | 5+ yrs | 2026-12-02 | [Apply](https://www.bellavego.com/jobs/berkeley-research-group-managing-consultant-government-contracts-accounting-6e115b1?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) |
+| [Berkeley Research Group](https://www.bellavego.com/firms/berkeley-research-group?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) | Managing Consultant - Government Contracts & Accounting | Washington | 5+ yrs | 2026-12-02 | [Apply](https://www.bellavego.com/jobs/berkeley-research-group-managing-consultant-government-contracts-accounting-6e115b1?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) |
 | [Charles River Associates](https://www.bellavego.com/firms/charles-river-associates?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) | Senior Associate/Litigation Services (Energy practice) | Washington | 5+ yrs | 2026-12-02 | [Apply](https://www.bellavego.com/jobs/charles-river-associates-senior-associate-litigation-services-energy-practice-8cffaae?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) |
 | [Robinhood](https://www.bellavego.com/firms/robinhood/2027-summer?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) | Corporate and Commercial Legal Intern (Summer 2027) | Washington | 2027 Summer Intern | 2026-12-01 | [Apply](https://www.bellavego.com/jobs/robinhood-corporate-and-commercial-legal-intern-summer-2027-dacc0c8?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) |
 | [Robinhood](https://www.bellavego.com/firms/robinhood/2027-summer?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) | Crypto Legal Intern (Summer 2027) | Washington | 2027 Summer Intern | 2026-12-01 | [Apply](https://www.bellavego.com/jobs/robinhood-crypto-legal-intern-summer-2027-971ca79?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) |
@@ -76,15 +76,15 @@ Track recruiting in your own Google Sheet: paste `=IMPORTDATA("https://www.bella
 | [Clifford Chance](https://www.bellavego.com/firms/clifford-chance/1l-summer?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) | 2027 Washington, DC 1L Chris Morvillo Scholarship | Washington | 1L | 2026-11-27 | [Apply](https://www.bellavego.com/jobs/clifford-chance-2027-washington-dc-1l-chris-morvillo-scholarship-e634e42?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) |
 | [Latham and Watkins](https://www.bellavego.com/firms/latham-and-watkins?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) | Professional Development Coordinator - Attorney Training | Washington | 3+ yrs | 2026-11-25 | [Apply](https://www.bellavego.com/jobs/latham-and-watkins-professional-development-coordinator-attorney-training-38c04e9?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) |
 | [FTI Consulting](https://www.bellavego.com/firms/fti-consulting?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) | Director, eDiscovery - Technology Consulting | Washington +more | 8+ yrs | 2026-11-24 | [Apply](https://www.bellavego.com/jobs/fti-consulting-director-ediscovery-technology-consulting-c4f913c?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) |
-| Fannie Mae | Associate General Counsel - Structured Finance & Securitization | Washington +more | 8+ yrs | 2026-11-24 | [Apply](https://www.bellavego.com/jobs/fannie-mae-associate-general-counsel-structured-finance-securitization-dc7c82f?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) |
+| [Fannie Mae](https://www.bellavego.com/firms/fannie-mae?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) | Associate General Counsel - Structured Finance & Securitization | Washington +more | 8+ yrs | 2026-11-24 | [Apply](https://www.bellavego.com/jobs/fannie-mae-associate-general-counsel-structured-finance-securitization-dc7c82f?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) |
 | [FINRA](https://www.bellavego.com/firms/finra?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) | Associate Director, State Government Affairs | Washington +more | 7+ yrs | 2026-11-24 | [Apply](https://www.bellavego.com/jobs/finra-associate-director-state-government-affairs-2cdd215?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) |
-| Winston and Strawn | Washington, DC - Practice Operations Manager - Litigation | Washington | 5+ yrs | 2026-11-24 | [Apply](https://www.bellavego.com/jobs/winston-and-strawn-washington-dc-practice-operations-manager-litigation-1e9daba?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) |
+| [Winston and Strawn](https://www.bellavego.com/firms/winston-and-strawn?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) | Washington, DC - Practice Operations Manager - Litigation | Washington | 5+ yrs | 2026-11-24 | [Apply](https://www.bellavego.com/jobs/winston-and-strawn-washington-dc-practice-operations-manager-litigation-1e9daba?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) |
 | [Citigroup](https://www.bellavego.com/firms/citigroup?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) | Head of AML Strategic Engagement - Senior Vice President | Washington | 10+ yrs | 2026-11-23 | [Apply](https://www.bellavego.com/jobs/citigroup-head-of-aml-strategic-engagement-senior-vice-president-8fbb774?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) |
 | [Munger Tolles and Olson](https://www.bellavego.com/firms/munger-tolles-and-olson/2027-full-time?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) | Attorney (Washington, DC) 2027 | Washington | 2027 FT Grad | 2026-10-19 | [Apply](https://www.bellavego.com/jobs/munger-tolles-and-olson-attorney-washington-dc-2027-84d525f?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) |
 
 ## How this list works
 
-- Sources: each employer's own applicant tracking system (Workday, Greenhouse, Lever, Oracle, iCIMS and others), checked daily.
+- Sources: each employer's own applicant tracking system (Workday, Greenhouse, Lever, Oracle, iCIMS and others), checked three times a day.
 - Class year and experience come from the posting text itself ("2028 Summer Analyst", "0-2 years", "JD required").
 - Closed postings drop off on the next refresh.
 
@@ -125,6 +125,12 @@ Track recruiting in your own Google Sheet: paste `=IMPORTDATA("https://www.bella
 - [Los Angeles Law Jobs](../../../los-angeles-law-jobs)
 - [Miami Law Jobs](../../../miami-law-jobs)
 - [San Francisco Finance Jobs](../../../san-francisco-finance-jobs)
+- [Summer 2028 Investment Banking Internships](../../../summer-2028-investment-banking-internships)
+- [Summer 2028 Finance Internships in New York](../../../summer-2028-finance-internships-nyc)
+- [Summer 2028 Finance Internships in Chicago](../../../summer-2028-finance-internships-chicago)
+- [Summer 2028 Finance Internships in California](../../../summer-2028-finance-internships-california)
+- [Venture Capital Jobs](../../../venture-capital-jobs)
+- [Restructuring and Distressed Jobs](../../../restructuring-distressed-jobs)
 
 ---
 Maintained by [BellAveGo](https://www.bellavego.com?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs). Spotted a wrong tag? Open an issue.
