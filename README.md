@@ -1,6 +1,6 @@
 # Washington DC Law Jobs
 
-**138 open roles at 67 employers** · updated December 22, 2026
+**138 open roles at 67 employers** · updated December 23, 2026
 
 Every open legal role in Washington, DC: law firm associates, regulatory and government practice, paralegals and policy-adjacent legal roles.
 
@@ -8,7 +8,7 @@ Every row is read from the employer's own careers site, not a repost aggregator,
 
 **Most openings right now:** DLA Piper (15), Hogan Lovells (7), Greenberg Traurig (6), Beacon Hill Staffing Group (via Beacon Hill Staffing) (5), Skadden (5), Morgan and Morgan (4), Alston and Bird (4), Sidley Austin (4)
 
-**12 of these were posted in the last 3 days.** They show as *New: members* below: members see the firm and apply link the day a role posts, while the first applications are still being read. [Try it free for 7 days](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs).
+**11 of these were posted in the last 3 days.** They show as *New: members* below: members see the firm and apply link the day a role posts, while the first applications are still being read. [Try it free for 7 days](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs).
 
 **Get your best matches by email, free, no card:** [pick your area and city](https://www.bellavego.com/law/washington?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs).
 
@@ -39,7 +39,7 @@ Dates are the ones employers state in their own postings; most state none. [All 
 | *Members only* | Paralegal - Litigation | Hybrid Remote<Span> | 0-2 yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) |
 | *Members only* | Contract Data Privacy Attorneys | Washington | 3+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) |
 | *Members only* | Government Affairs Consultant | Washington | 6+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) |
-| *Members only* | Intellectual Property Legal Assistant - Professional Apprenticeship | Washington | 0-2 yrs | 2026-12-20 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) |
+| Hylton-Rodic Law | Intellectual Property Legal Assistant - Professional Apprenticeship | Washington | 0-2 yrs | 2026-12-20 | [Apply](https://www.bellavego.com/jobs/hylton-rodic-law-intellectual-property-legal-assistant-professional-apprenticeship-0e40c3b?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) |
 | [FTI Consulting](https://www.bellavego.com/firms/fti-consulting?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) | Director, Imports, Trade Compliance and Customs / Forensic and Litigation Consulting | Washington +more | 6+ yrs | 2026-12-18 | [Apply](https://www.bellavego.com/jobs/fti-consulting-director-imports-trade-compliance-and-customs-forensic-and-litigation-008e334?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) |
 | [FTI Consulting](https://www.bellavego.com/firms/fti-consulting?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) | Director, Imports, Trade Compliance and Customs / Forensic and Litigation Consulting | Washington +more | 6+ yrs | 2026-12-18 | [Apply](https://www.bellavego.com/jobs/fti-consulting-director-imports-trade-compliance-and-customs-forensic-and-litigation-ca0e08c?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) |
 | OpenAI | Senior Counsel, AI Product | Washington | 8+ yrs | 2026-12-18 | [Apply](https://www.bellavego.com/jobs/openai-senior-counsel-ai-product-9bc1e79?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) |
