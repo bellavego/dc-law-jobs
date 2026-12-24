@@ -10,7 +10,7 @@ Every row is read from the employer's own careers site, not a repost aggregator,
 
 **14 of these were posted in the last 3 days.** They show as *New: members* below: members see the firm and apply link the day a role posts, while the first applications are still being read. [Try it free for 7 days](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs).
 
-**Get your best matches by email, free, no card:** [pick your area and city](https://www.bellavego.com/law/washington?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs).
+**Get the new roles that fit you by email, up to twice a day:** [start a 7-day free trial](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs), then $17 a month. Card needed; cancel before day 7 and you pay nothing.
 
 Quick answers with live counts: [who is hiring in finance and law right now](https://www.bellavego.com/answers?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs).
 
@@ -28,20 +28,20 @@ Dates are the ones employers state in their own postings; most state none. [All 
 
 | Firm | Role | Location | Experience / class | Posted | Apply |
 |---|---|---|---|---|---|
-| *Members only* | Public Finance Associate | Washington | 2+ yrs | 2026-12-23 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) |
-| *Members only* | Summer 2027 Office of the General Counsel Undergraduate Internship | Washington D.C. | 2027 Summer Intern | 2026-12-23 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) |
-| *Members only* | Business Immigration Coordinator | US-Washington | 0-2 yrs | 2026-12-22 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) |
-| *Members only* | Environmental Regulatory Associate (DC or Atlanta) | Washington +more | 2+ yrs | 2026-12-22 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) |
-| *Members only* | Litigation Attorney | Washington | 0-2 yrs | 2026-12-22 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) |
-| *Members only* | Project Finance Associate | Washington | 4+ yrs | 2026-12-22 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) |
-| *Members only* | Tax Associate | Washington | 2+ yrs | 2026-12-22 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) |
-| *Members only* | Of Counsel | Washington +more | 7+ yrs | 2026-12-22 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) |
-| *Members only* | Litigation Assistant | Washington | 2+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) |
-| *Members only* | Summer 2027 Education & Workplace Justice Intern (Law Student) | Washington | 2027 Summer Intern | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) |
-| *Members only* | Executive Legal Assistant - Litigation | Hybrid Remote<Span> | 0-2 yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) |
-| *Members only* | Paralegal - Litigation | Hybrid Remote<Span> | 0-2 yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) |
-| *Members only* | Contract Data Privacy Attorneys | Washington | 3+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) |
-| *Members only* | Government Affairs Consultant | Washington | 6+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) |
+| *Members only* | Public Finance Associate | Washington | 2+ yrs | 2026-12-23 | [New: members](https://www.bellavego.com/sign-up?for=leveraged-finance-capital-markets&utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) |
+| *Members only* | Summer 2027 Office of the General Counsel Undergraduate Internship | Washington D.C. | 2027 Summer Intern | 2026-12-23 | [New: members](https://www.bellavego.com/sign-up?for=2027-summer/general-counsel-in-house&utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) |
+| *Members only* | Business Immigration Coordinator | US-Washington | 0-2 yrs | 2026-12-22 | [New: members](https://www.bellavego.com/sign-up?for=immigration-law&utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) |
+| *Members only* | Environmental Regulatory Associate (DC or Atlanta) | Washington +more | 2+ yrs | 2026-12-22 | [New: members](https://www.bellavego.com/sign-up?for=regulatory-healthcare-law&utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) |
+| *Members only* | Litigation Attorney | Washington | 0-2 yrs | 2026-12-22 | [New: members](https://www.bellavego.com/sign-up?for=commercial-litigation&utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) |
+| *Members only* | Project Finance Associate | Washington | 4+ yrs | 2026-12-22 | [New: members](https://www.bellavego.com/sign-up?for=leveraged-finance-capital-markets&utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) |
+| *Members only* | Tax Associate | Washington | 2+ yrs | 2026-12-22 | [New: members](https://www.bellavego.com/sign-up?for=transactional-tax&utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) |
+| *Members only* | Of Counsel | Washington +more | 7+ yrs | 2026-12-22 | [New: members](https://www.bellavego.com/sign-up?for=general-counsel-in-house&utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) |
+| *Members only* | Litigation Assistant | Washington | 2+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?for=paralegal-legal-support&utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) |
+| *Members only* | Summer 2027 Education & Workplace Justice Intern (Law Student) | Washington | 2027 Summer Intern | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?for=2027-summer/law-student-programs&utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) |
+| *Members only* | Executive Legal Assistant - Litigation | Hybrid Remote<Span> | 0-2 yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?for=paralegal-legal-support&utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) |
+| *Members only* | Paralegal - Litigation | Hybrid Remote<Span> | 0-2 yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?for=paralegal-legal-support&utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) |
+| *Members only* | Contract Data Privacy Attorneys | Washington | 3+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?for=general-counsel-in-house&utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) |
+| *Members only* | Government Affairs Consultant | Washington | 6+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?for=regulatory-healthcare-law&utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) |
 | Hylton-Rodic Law | Intellectual Property Legal Assistant - Professional Apprenticeship | Washington | 0-2 yrs | 2026-12-20 | [Apply](https://www.bellavego.com/jobs/hylton-rodic-law-intellectual-property-legal-assistant-professional-apprenticeship-0e40c3b?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) |
 | [FTI Consulting](https://www.bellavego.com/firms/fti-consulting?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) | Director, Imports, Trade Compliance and Customs / Forensic and Litigation Consulting | Washington +more | 6+ yrs | 2026-12-18 | [Apply](https://www.bellavego.com/jobs/fti-consulting-director-imports-trade-compliance-and-customs-forensic-and-litigation-008e334?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) |
 | [FTI Consulting](https://www.bellavego.com/firms/fti-consulting?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) | Director, Imports, Trade Compliance and Customs / Forensic and Litigation Consulting | Washington +more | 6+ yrs | 2026-12-18 | [Apply](https://www.bellavego.com/jobs/fti-consulting-director-imports-trade-compliance-and-customs-forensic-and-litigation-ca0e08c?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) |
