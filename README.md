@@ -1,6 +1,6 @@
 # Washington DC Law Jobs
 
-**141 open roles at 67 employers** · updated December 23, 2026
+**141 open roles at 67 employers** · updated December 24, 2026
 
 Every open legal role in Washington, DC: law firm associates, regulatory and government practice, paralegals and policy-adjacent legal roles.
 
@@ -8,7 +8,7 @@ Every row is read from the employer's own careers site, not a repost aggregator,
 
 **Most openings right now:** DLA Piper (16), Hogan Lovells (7), Beacon Hill Staffing Group (via Beacon Hill Staffing) (5), Skadden (5), ACLU (5), Morgan and Morgan (4), Alston and Bird (4), Greenberg Traurig (4)
 
-**14 of these were posted in the last 3 days.** They show as *New: members* below: members see the firm and apply link the day a role posts, while the first applications are still being read. [Try it free for 7 days](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs).
+**8 of these were posted in the last 3 days.** They show as *New: members* below: members see the firm and apply link the day a role posts, while the first applications are still being read. [Try it free for 7 days](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs).
 
 **Get the new roles that fit you by email, up to twice a day:** [start a 7-day free trial](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs), then $17 a month. Card needed; cancel before day 7 and you pay nothing.
 
@@ -36,12 +36,12 @@ Dates are the ones employers state in their own postings; most state none. [All 
 | *Members only* | Project Finance Associate | Washington | 4+ yrs | 2026-12-22 | [New: members](https://www.bellavego.com/sign-up?for=leveraged-finance-capital-markets&utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) |
 | *Members only* | Tax Associate | Washington | 2+ yrs | 2026-12-22 | [New: members](https://www.bellavego.com/sign-up?for=transactional-tax&utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) |
 | *Members only* | Of Counsel | Washington +more | 7+ yrs | 2026-12-22 | [New: members](https://www.bellavego.com/sign-up?for=general-counsel-in-house&utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) |
-| *Members only* | Litigation Assistant | Washington | 2+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?for=paralegal-legal-support&utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) |
-| *Members only* | Summer 2027 Education & Workplace Justice Intern (Law Student) | Washington | 2027 Summer Intern | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?for=2027-summer/law-student-programs&utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) |
-| *Members only* | Executive Legal Assistant - Litigation | Hybrid Remote<Span> | 0-2 yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?for=paralegal-legal-support&utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) |
-| *Members only* | Paralegal - Litigation | Hybrid Remote<Span> | 0-2 yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?for=paralegal-legal-support&utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) |
-| *Members only* | Contract Data Privacy Attorneys | Washington | 3+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?for=general-counsel-in-house&utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) |
-| *Members only* | Government Affairs Consultant | Washington | 6+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?for=regulatory-healthcare-law&utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) |
+| [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) | Litigation Assistant | Washington | 2+ yrs | 2026-12-21 | [Apply](https://www.bellavego.com/jobs/morgan-and-morgan-litigation-assistant-fee4bef?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) |
+| National Womens Law Center | Summer 2027 Education & Workplace Justice Intern (Law Student) | Washington | 2027 Summer Intern | 2026-12-21 | [Apply](https://www.bellavego.com/jobs/national-womens-law-center-summer-2027-education-workplace-justice-intern-law-student-08928ed?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) |
+| [Davis Wright Tremaine](https://www.bellavego.com/firms/davis-wright-tremaine?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) | Executive Legal Assistant - Litigation | Hybrid Remote<Span> | 0-2 yrs | 2026-12-21 | [Apply](https://www.bellavego.com/jobs/davis-wright-tremaine-executive-legal-assistant-litigation-266e1a4?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) |
+| [Davis Wright Tremaine](https://www.bellavego.com/firms/davis-wright-tremaine?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) | Paralegal - Litigation | Hybrid Remote<Span> | 0-2 yrs | 2026-12-21 | [Apply](https://www.bellavego.com/jobs/davis-wright-tremaine-paralegal-litigation-348905d?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) |
+| [Beacon Hill Staffing Group (via Beacon Hill Staffing)](https://www.bellavego.com/firms/beacon-hill-staffing-group-via-beacon-hill-staffing?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) | Contract Data Privacy Attorneys | Washington | 3+ yrs | 2026-12-21 | [Apply](https://www.bellavego.com/jobs/beacon-hill-staffing-group-via-beacon-hi-contract-data-privacy-attorneys-4597a11?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) |
+| [DLA Piper](https://www.bellavego.com/firms/dla-piper?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) | Government Affairs Consultant | Washington | 6+ yrs | 2026-12-21 | [Apply](https://www.bellavego.com/jobs/dla-piper-government-affairs-consultant-12b5143?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) |
 | Hylton-Rodic Law | Intellectual Property Legal Assistant - Professional Apprenticeship | Washington | 0-2 yrs | 2026-12-20 | [Apply](https://www.bellavego.com/jobs/hylton-rodic-law-intellectual-property-legal-assistant-professional-apprenticeship-0e40c3b?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) |
 | [FTI Consulting](https://www.bellavego.com/firms/fti-consulting?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) | Director, Imports, Trade Compliance and Customs / Forensic and Litigation Consulting | Washington +more | 6+ yrs | 2026-12-18 | [Apply](https://www.bellavego.com/jobs/fti-consulting-director-imports-trade-compliance-and-customs-forensic-and-litigation-008e334?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) |
 | [FTI Consulting](https://www.bellavego.com/firms/fti-consulting?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) | Director, Imports, Trade Compliance and Customs / Forensic and Litigation Consulting | Washington +more | 6+ yrs | 2026-12-18 | [Apply](https://www.bellavego.com/jobs/fti-consulting-director-imports-trade-compliance-and-customs-forensic-and-litigation-ca0e08c?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) |
@@ -172,7 +172,7 @@ Dates are the ones employers state in their own postings; most state none. [All 
 
 ## How this list works
 
-- Sources: each employer's own applicant tracking system (Workday, Greenhouse, Lever, Oracle, iCIMS and others), checked three times a day.
+- Sources: each employer's own applicant tracking system (Workday, Greenhouse, Lever, Oracle, iCIMS and others), checked once a day.
 - Class year and experience come from the posting text itself ("2028 Summer Analyst", "0-2 years", "JD required").
 - Closed postings drop off on the next refresh.
 
