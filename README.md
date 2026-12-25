@@ -2,9 +2,9 @@
 
 Legal roles in Washington, DC: law firm associates, regulatory and government practice, paralegals and policy-adjacent legal roles.
 
-**143 open postings from 70 employers on our board** · updated December 24, 2026, once a day · [search and filter them](https://www.bellavego.com/law/washington?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs)
+**143 open postings from 70 employers on our board** · updated December 25, 2026, once a day · [search and filter them](https://www.bellavego.com/law/washington?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs)
 
-**11** were posted in the last 3 days. Those rows leave out the employer until the date shown, when they open to everyone. [Members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) see them now.
+**5** were posted in the last 3 days. Those rows leave out the employer until the date shown, when they open to everyone. [Members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) see them now.
 
 Jump to: [Closing soonest](#closing-soonest)
 
@@ -15,12 +15,12 @@ Jump to: [Closing soonest](#closing-soonest)
 | *New* | Public Finance Associate | Washington, DC | 2+ yrs |  | 2026-12-23 | [Opens Dec 26](https://www.bellavego.com/law/experienced/leveraged-finance-capital-markets?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) |
 | *New* | Summer 2027 Office of the General Counsel Undergraduate Internship | Washington, DC | Summer 2027 |  | 2026-12-23 | [Opens Dec 26](https://www.bellavego.com/internships/2027-summer?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) |
 | *New* | Special Counsel, Decriminalization | Washington, DC | 0-2 yrs (est.) |  | 2026-12-23 | [Opens Dec 26](https://www.bellavego.com/law/entry-level/general-counsel-in-house?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) |
-| *New* | Senior Corporate Counsel, Public Sector Compliance | Washington, DC +3 | 10+ yrs | $256K-$373K | 2026-12-22 | [Opens Dec 25](https://www.bellavego.com/law/experienced/public-company-m-a-corporate?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) |
-| *New* | Litigation Attorney | Washington, DC | 0-2 yrs (est.) |  | 2026-12-22 | [Opens Dec 25](https://www.bellavego.com/law/entry-level/commercial-litigation?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) |
-| *New* | Project Finance Associate | Washington, DC | 4+ yrs | $385K | 2026-12-22 | [Opens Dec 25](https://www.bellavego.com/law/experienced/leveraged-finance-capital-markets?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) |
-| *New* | Tax Associate | Washington, DC | 2+ yrs (est.) | $270K | 2026-12-22 | [Opens Dec 25](https://www.bellavego.com/law/experienced/transactional-tax?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) |
-| *New* | Business Immigration Coordinator | Washington, DC | 0-2 yrs (est.) |  | 2026-12-22 | [Opens Dec 25](https://www.bellavego.com/law/entry-level/immigration-law?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) |
-| *New* | Environmental Regulatory Associate (DC or Atlanta) | Washington, DC +1 | 2+ yrs | $245K-$385K | 2026-12-22 | [Opens Dec 25](https://www.bellavego.com/law/experienced/regulatory-healthcare-law?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) |
+| [Cisco](https://www.bellavego.com/firms/cisco?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) | Senior Corporate Counsel, Public Sector Compliance | Washington, DC +3 | 10+ yrs | $256K-$373K | 2026-12-22 | [Apply](https://www.bellavego.com/jobs/cisco-senior-corporate-counsel-public-sector-compliance-50533b7?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) |
+| Relman Colfax | Litigation Attorney | Washington, DC | 0-2 yrs (est.) |  | 2026-12-22 | [Apply](https://www.bellavego.com/jobs/relman-colfax-litigation-attorney-5e18847?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) |
+| [Dechert](https://www.bellavego.com/firms/dechert?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) | Project Finance Associate | Washington, DC | 4+ yrs | $385K | 2026-12-22 | [Apply](https://www.bellavego.com/jobs/dechert-project-finance-associate-18827de?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) |
+| [Dechert](https://www.bellavego.com/firms/dechert?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) | Tax Associate | Washington, DC | 2+ yrs (est.) | $270K | 2026-12-22 | [Apply](https://www.bellavego.com/jobs/dechert-tax-associate-1c5a087?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) |
+| [Fragomen](https://www.bellavego.com/firms/fragomen?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) | Business Immigration Coordinator | Washington, DC | 0-2 yrs (est.) |  | 2026-12-22 | [Apply](https://www.bellavego.com/jobs/fragomen-business-immigration-coordinator-6a05d3a?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) |
+| [DLA Piper](https://www.bellavego.com/firms/dla-piper?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) | Environmental Regulatory Associate (DC or Atlanta) | Washington, DC +1 | 2+ yrs | $245K-$385K | 2026-12-22 | [Apply](https://www.bellavego.com/jobs/dla-piper-environmental-regulatory-associate-dc-or-atlanta-9943264?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) |
 | [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) | Litigation Assistant | Washington, DC | 2+ yrs | $51K-$60K | 2026-12-21 | [Apply](https://www.bellavego.com/jobs/morgan-and-morgan-litigation-assistant-fee4bef?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) |
 | National Womens Law Center | Summer 2027 Education & Workplace Justice Intern (Law Student) | Washington, DC | Summer 2027 | $38K | 2026-12-21 | [Apply](https://www.bellavego.com/jobs/national-womens-law-center-summer-2027-education-workplace-justice-intern-law-student-08928ed?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) |
 | [Davis Wright Tremaine](https://www.bellavego.com/firms/davis-wright-tremaine?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) | Executive Legal Assistant - Litigation | Washington, DC | 0-2 yrs (est.) |  | 2026-12-21 | [Apply](https://www.bellavego.com/jobs/davis-wright-tremaine-executive-legal-assistant-litigation-266e1a4?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) |
@@ -156,6 +156,7 @@ Jump to: [Closing soonest](#closing-soonest)
 | Closes | Employer | Open postings |
 |---|---|---|
 | Dec 31, 2026 | Xcel Energy | 1 |
+| Jan 4, 2027 | [Cisco](https://www.bellavego.com/firms/cisco?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs) | 1 |
 
 Dates are the ones employers state in their own postings; most state none. [All deadlines](https://www.bellavego.com/deadlines?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs).
 
