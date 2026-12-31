@@ -2,28 +2,26 @@
 
 Legal roles in Washington, DC: law firm associates, regulatory and government practice, paralegals and policy-adjacent legal roles.
 
-**165 jobs free to read in full.** Click a title, then Apply on its page opens the original posting (with a free account: one click with Google, no card). Updated December 31, 2026, once a day. [Search and filter](https://www.bellavego.com/law/washington?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs&utm_content=dc-law-jobs.top-search).
+**165 jobs free to read.** Updated December 31, 2026, once a day from employers' and recruiters' own career sites. [Search and filter](https://www.bellavego.com/law/washington?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs&utm_content=dc-law-jobs.top-search).
 
-**Get the ones that fit you by email, free.** [Make a free account](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs&utm_content=dc-law-jobs.top-account) with Google and say what you want: the work, the city, your class year. We email you new jobs that fit, and you can open every job here up to 3 days early. No card.
-
-Jump to: [More closing dates](#more-closing-dates) · [New in the last 3 days (1)](#new-in-the-last-3-days-1)
+**[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs&utm_content=dc-law-jobs.top-account).** Free account with Google, no card. You need it to apply, and it shows the newest role here now ([title](#new-in-the-last-3-days-1)).
 
 **Closing in the next 14 days (4 jobs)**
 
-- **Dec 31** · [FERC Attorney](https://www.bellavego.com/jobs/xcel-energy-ferc-attorney-0d9edc9?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs&utm_content=dc-law-jobs.top-closing) · Xcel Energy · Washington, DC
-- **Jan 4** · [Senior Corporate Counsel, Public Sector Compliance](https://www.bellavego.com/jobs/cisco-senior-corporate-counsel-public-sector-compliance-50533b7?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs&utm_content=dc-law-jobs.top-closing) · Cisco · Washington, DC +3
-- **Jan 8** · [Summer 2027 DNC Civic Engagement and Voter Protection Legal Internship](https://www.bellavego.com/jobs/democratic-national-committee-summer-2027-dnc-civic-engagement-and-voter-protection-legal-internship-8d01688?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs&utm_content=dc-law-jobs.top-closing) · Democratic National Committee · Washington, DC · [1 more at Democratic National Committee](https://www.bellavego.com/firms/democratic-national-committee/2027-summer?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs&utm_content=dc-law-jobs.closing-more)
+- **Dec 31** · [FERC Attorney](https://www.bellavego.com/jobs/xcel-energy-ferc-attorney-0d9edc9?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs&utm_content=dc-law-jobs.top-closing) · Xcel Energy · Washington, DC · $148K-$220K a year
+- **Jan 4** · [Senior Corporate Counsel, Public Sector Compliance](https://www.bellavego.com/jobs/cisco-senior-corporate-counsel-public-sector-compliance-50533b7?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs&utm_content=dc-law-jobs.top-closing) · Cisco · Washington, DC +3 · $256K-$373K a year
+- **Jan 8** · [Summer 2027 DNC Civic Engagement and Voter Protection Legal Internship](https://www.bellavego.com/jobs/democratic-national-committee-summer-2027-dnc-civic-engagement-and-voter-protection-legal-internship-8d01688?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs&utm_content=dc-law-jobs.top-closing) · Democratic National Committee · Washington, DC · $3.7K yearly rate · [1 more at Democratic National Committee](https://www.bellavego.com/firms/democratic-national-committee/2027-summer?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs&utm_content=dc-law-jobs.closing-more)
 - [More closing dates](#more-closing-dates)
+
+Jump to: [New in the last 3 days (1)](#new-in-the-last-3-days-1)
 
 **Newest free jobs**
 
-- [Litigation Paralegal](https://www.bellavego.com/jobs/morgan-and-morgan-litigation-paralegal-a3c3eeb?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs&utm_content=dc-law-jobs.top-free) · Morgan and Morgan · Washington, DC · posted Dec 28
-- [AML Sanctions Advisor Sr](https://www.bellavego.com/jobs/pnc-aml-sanctions-advisor-sr-25991b4?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs&utm_content=dc-law-jobs.top-free) · PNC · Washington, DC +2 · posted Dec 28
-- [Multiple Offices- Corporate, M&A and Securities Associate](https://www.bellavego.com/jobs/blank-rome-multiple-offices-corporate-m-a-and-securities-associate-79b0c6d?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs&utm_content=dc-law-jobs.top-free) · Blank Rome · Washington, DC +1 · posted Dec 28
+- [Litigation Paralegal](https://www.bellavego.com/jobs/morgan-and-morgan-litigation-paralegal-a3c3eeb?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs&utm_content=dc-law-jobs.top-free) · Morgan and Morgan · Washington, DC · $65K-$90K a year · posted Dec 28
+- [AML Sanctions Advisor Sr](https://www.bellavego.com/jobs/pnc-aml-sanctions-advisor-sr-25991b4?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs&utm_content=dc-law-jobs.top-free) · PNC · Washington, DC +2 · $112K-$250K a year · posted Dec 28
+- [Multiple Offices- Corporate, M&A and Securities Associate](https://www.bellavego.com/jobs/blank-rome-multiple-offices-corporate-m-a-and-securities-associate-79b0c6d?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs&utm_content=dc-law-jobs.top-free) · Blank Rome · Washington, DC +1 · $320K-$440K a year · posted Dec 28
 - [Summer 2027 Judicial Intern, Judge Pan](https://www.bellavego.com/jobs/us-court-of-appeals-d-c-circuit-summer-2027-judicial-intern-judge-pan-af45853?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs&utm_content=dc-law-jobs.top-free) · US Court of Appeals, D.C. Circuit · Washington, DC · posted Dec 26
 - [Summer 2027 Judicial Intern, Judge Sharbaugh](https://www.bellavego.com/jobs/us-district-court-district-of-columbia-summer-2027-judicial-intern-judge-sharbaugh-3ee3620?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs&utm_content=dc-law-jobs.top-free) · US District Court, District of Columbia · Washington, DC · posted Dec 26
-
-**A free account opens 1 newer job now**, up to 3 days before it is free here: [see today's roles](https://www.bellavego.com/law/washington?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs&utm_content=dc-law-jobs.top-new) or [the titles below](#new-in-the-last-3-days-1). Sign in with Google, no card.
 
 **Closest lists:** [Entry-Level Legal Jobs](https://github.com/bellavego/entry-level-legal-jobs) · [Law Firm Attorney Jobs](https://github.com/bellavego/law-firm-attorney-jobs)
 
@@ -31,7 +29,7 @@ Jump to: [More closing dates](#more-closing-dates) · [New in the last 3 days (1
 
 **Employers with the most open roles:** DLA Piper (17), Hogan Lovells (7), Skadden (5), US District Court, District of Columbia (5), Alston and Bird (4), Amica Center for Immigrant Rights (4). 107 postings state pay and 23 state a closing date.
 
-**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/dc-law-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20). If this list helps, star it so you can find it again.
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/dc-law-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
 
 ## More closing dates
 
@@ -257,4 +255,4 @@ Membership adds the newest roles and up to two emails a day with roles that fit 
 - [All lists](https://github.com/bellavego?tab=repositories)
 
 ---
-Maintained by [BellAveGo](https://www.bellavego.com?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs&utm_content=dc-law-jobs.footer), a job board for finance, law and real estate. Star this list to find it again. Wrong tag or a closed role? [Tell us in an issue](https://github.com/bellavego/dc-law-jobs/issues/new).
+Maintained by [BellAveGo](https://www.bellavego.com?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs&utm_content=dc-law-jobs.footer), a job board for finance, law and real estate. Wrong tag or a closed role? [Tell us in an issue](https://github.com/bellavego/dc-law-jobs/issues/new).
