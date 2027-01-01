@@ -27,12 +27,6 @@ Jump to: [New in the last 3 days (1)](#new-in-the-last-3-days-1)
 
 **Closest lists:** [Entry-Level Legal Jobs](https://github.com/bellavego/entry-level-legal-jobs) · [Law Firm Attorney Jobs](https://github.com/bellavego/law-firm-attorney-jobs)
 
-**169 open postings from 83 employers on our board** (166 different jobs; some are posted once per office).
-
-**Employers with the most open roles:** DLA Piper (17), Hogan Lovells (7), Skadden (5), US District Court, District of Columbia (5), Alston and Bird (4), Amica Center for Immigrant Rights (4). 107 postings state pay and 22 state a closing date.
-
-**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/dc-law-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
-
 ## More closing dates
 
 | Closes | Employer | Roles |
@@ -225,6 +219,14 @@ These are the newest roles on our board. The employer shows here on the date giv
 | Role | Location | Link |
 |---|---|---|
 | Paralegal - IP Litigation | Washington, DC | [Opens Jan 1](https://www.bellavego.com/law/experienced/paralegal-legal-support?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs&utm_content=dc-law-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=b383255&utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs&utm_content=dc-law-jobs.locked-trial) |
+
+## This list in numbers
+
+**169 open postings from 83 employers on our board** (166 different jobs; some are posted once per office).
+
+**Employers with the most open roles:** DLA Piper (17), Hogan Lovells (7), Skadden (5), US District Court, District of Columbia (5), Alston and Bird (4), Amica Center for Immigrant Rights (4). 107 postings state pay and 22 state a closing date.
+
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/dc-law-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
 
 ## How to read this list
 
