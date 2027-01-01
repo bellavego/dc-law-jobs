@@ -230,7 +230,7 @@ These are the newest roles on our board. The employer shows here on the date giv
 
 **Employers with the most open roles:** DLA Piper (17), Hogan Lovells (7), Skadden (5), US District Court, District of Columbia (5), Alston and Bird (4), Amica Center for Immigrant Rights (4). 108 postings state pay and 22 state a closing date.
 
-**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/dc-law-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/dc-law-jobs/issues/new?template=role.yml).
 
 ## How to read this list
 
@@ -241,7 +241,7 @@ These are the newest roles on our board. The employer shows here on the date giv
 ## Free tools
 
 - Google Sheet: paste `=IMPORTDATA("https://www.bellavego.com/feeds/opened.csv")` into cell A1 to list each firm and the day it opened ([how it works](https://www.bellavego.com/tracker?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs&utm_content=dc-law-jobs.sheet)).
-- [Recruiting calendar](https://www.bellavego.com/recruiting-calendar?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs&utm_content=dc-law-jobs.calendar) for Google, Apple or Outlook.
+- [Recruiting calendar](https://www.bellavego.com/recruiting-calendar?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs&utm_content=dc-law-jobs.calendar) for Google, Apple or Outlook, with the day each employer opened.
 - [Who is hiring in finance and law right now](https://www.bellavego.com/answers?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs&utm_content=dc-law-jobs.answers).
 
 Membership adds the newest roles and up to two emails a day with roles that fit you: [join free](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs&utm_content=dc-law-jobs.trial) with a Google account, no card.
