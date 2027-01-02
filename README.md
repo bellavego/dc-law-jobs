@@ -2,6 +2,8 @@
 
 Attorney jobs, paralegal jobs, regulatory and compliance jobs in Washington, DC.
 
+**Closes Monday, January 4:** [Senior Corporate Counsel, Public Sector Compliance](https://www.bellavego.com/jobs/cisco-senior-corporate-counsel-public-sector-compliance-50533b7?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs&utm_content=dc-law-jobs.top-tomorrow) at Cisco.
+
 **175 jobs free to read.** Updated January 2, 2027, once a day from employers' and recruiters' own career sites. [Search and filter](https://www.bellavego.com/law/washington?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs&utm_content=dc-law-jobs.top-search).
 
 **[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=dc-law-jobs&utm_content=dc-law-jobs.top-account).** Free account with Google, no card. You need it to apply, and it shows the 4 newest roles here now ([titles](#new-in-the-last-3-days-4)).
